@@ -435,18 +435,35 @@ body {
     color: white;
     border: none;
     background-color: lightseagreen;
-    height: 40px;
     width: 80px;
-    margin-left: 45%;
+    height: 40px;
+    margin-left: -45000%;
     margin-top: 5%;
+    cursor: pointer;
+    animation: heb 0.5s linear forwards;
+    animation-delay: 43s;
 }
+
+.gameover a {
+    animation: heb 0.5s linear forwards;
+
+}
+
+
+@keyframes heb {
+    100% {
+        margin-left: 23%;
+    }
+}
+
 
 
 
 
 @media (max-width :400px) {
 
-    body{
+
+    body {
         background: url(HD-wallpaper-nature-beautiful-flowers-landscape-relaxing-simple.jpg);
     }
 
@@ -468,7 +485,7 @@ body {
 
     .gameover button {
         margin-top: 80%;
-        margin-left: 40%;
+
     }
 
     .checkme {
