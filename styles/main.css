@@ -1,0 +1,126 @@
+html {
+    overflow: hidden;
+}
+
+.background{
+    background: url(../image/image/space.jpeg);
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    opacity: 0.9;
+    animation: move 10s linear infinite;
+}
+
+.mercury {
+    background: url(../image/image/mercury.png);
+    margin-top: 38%;
+    margin-left: 6%;
+    width: 80px;
+    height: 80px;
+
+
+}
+.venus {
+    background: url(../image/image/venus.png);
+    margin-top: 30%;
+    margin-left: 17%;
+    width: 120px;
+    height: 120px;}
+.earth {
+    background: url(../image/image/earth.png);
+    margin-top: 18%;
+    margin-left: 28%;
+    width: 120px;
+    height: 120px;}
+.mars {
+    background: url(../image/image/mars.png);
+    margin-top: 25%;
+    margin-left: 42%;
+    width: 90px;
+    height: 90px;}
+.jupitar {
+    background: url(../image/image/jupitar.png);
+    margin-top: 1%;
+    margin-left: 39%;
+    width: 280px;
+    height: 280px;}
+.saturn {
+    background: url(../image/image/saturn.png);
+    margin-top: 3%;
+    margin-left: 65%;
+    width: 345px;
+    height: 149px;
+    transform: rotate(-15deg);
+}
+.uranus {
+    background: url(../image/image/uranus.png);
+    margin-top: 22.3%;
+    margin-left: 60%;
+    width: 213px;
+    height: 100px;
+    transform: rotate(10deg);
+}
+.neptune {
+    background: url(../image/image/neptune.png);
+    margin-top: 33.3%;
+    margin-left: 73%;
+    width: 160px;
+    height: 160px;}
+.pluto {
+    background: url(../image/image/pluto.png);
+    margin-top: 40.3%;
+    margin-left: 93%;
+    width: 30px;
+    height: 30px;}
+
+
+ 
+.mercury,
+.venus,
+.earth,
+.mars,
+.jupitar,
+.saturn,
+.uranus,
+.neptune,
+.pluto {
+    position: absolute;
+    background-size: cover;background-repeat: no-repeat;
+}
+
+
+@media (max-width: 780px) {
+
+    .background{
+        background: url(../image/image/space.jpeg);
+        animation: bak 0.000001s linear;
+        filter: contrast(1.7);
+        height: 1920px;
+    }
+    .mercury,
+    .venus,.earth,
+    .mars,
+    .jupitar, 
+    .saturn,
+    .uranus,
+    .neptune,
+    .pluto {
+        position: relative;
+        margin: auto ;
+        margin-top: 86px;
+
+    }
+
+    nav{
+        display: none;
+    }
+}
+
+    @media (max-width: 780px) {
+        html {
+            overflow: scroll;
+        }
+    }
+
