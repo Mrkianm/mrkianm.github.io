@@ -1,0 +1,144 @@
+@font-face {
+    font-family: "BNazanin";
+    src: url(../fonts/BNAZANIN.TTF) format(truetype);
+    font-weight: normal;
+    font-style: normal;
+
+}
+
+
+
+* {
+    font-family: "BNazanin", Arial, Helvetica, sans-serif !important;
+}
+
+
+
+
+
+@keyframes move {
+    from {
+        margin-top: -1920px;
+    }
+
+
+}
+
+@keyframes bak {
+    from {
+        margin-top: -1920px;
+    }
+}
+
+@keyframes FadeInAnimation {
+    0% {
+        background-color: whitesmoke;
+    }
+
+    100% {
+        background-color: black;
+    }
+
+}
+
+@keyframes rotation {
+    0% {
+        transform: rotate(0deg);
+
+    }
+
+    100% {
+        transform: rotate(720deg);
+
+    }
+}
+
+@keyframes dontMove {
+    0% {
+        margin-left: -45%;
+    }
+
+    100% {
+        margin-left: 45%;
+    }
+}
+
+@keyframes dontMovee {
+    0% {
+        margin-left: -45%;
+    }
+
+    100% {
+        margin-left: 25%;
+    }
+}
+
+@keyframes opacity {
+    0% {
+        opacity: 0;
+        padding-top: 30%;
+    }
+
+    100% {
+        opacity: 1;
+    }
+}
+
+@keyframes donttMove {
+    0% {
+        margin-left: -38%;
+    }
+
+    100% {
+        margin-left: 38%;
+    }
+}
+
+@keyframes SideAnimations {
+    0% {
+        left: -100%;
+        right: 180%;
+    }
+
+    100% {
+        left: 0;
+        right: 83%;
+    }
+}
+
+@keyframes lang {
+    0% {
+        right: -10%;
+    }
+
+    100% {}
+
+
+
+}
+
+lang-picker {
+    width: 40px;
+    height: 70px;
+    position: absolute;
+    right: 0;
+    top: 20vh;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 20px 0;
+    z-index: 30;
+    justify-content: center;
+    align-items: center;
+    transition: 1.5s;
+    animation: lang 0.5s linear 1;
+}
+
+lang-picker a {
+    transform: rotate(-90deg);
+    font-family: sans-serif;
+    font-weight: 500;
+    text-decoration: none;
+    color: white;
+    transition: 1.5s;
+}
